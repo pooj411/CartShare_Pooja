@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CartShare - Login</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <h2 class="logo">🛒 CartShare</h2>
+            <span class="nav-text">Smart Group Shopping</span>
+        </div>
+    </nav>
+
+    <!-- Login Section -->
+    <section class="login-section">
+
+        <div class="login-card">
+
+            <h1>Welcome to CartShare!</h1>
+
+            <p>Shop Together, Save Together!</p>
+
+            <div class="login-icon">🛍️</div>
+
+            <form id="loginForm">
+
+                <label for="username">Enter Your Full Name</label>
+
+                <input
+                    type="text"
+                    id="username"
+                    class="form-control"
+                    placeholder="Enter your full name"
+                    autocomplete="name"
+                    required
+                >
+
+                <button type="submit" class="btn-login" id="loginButton">
+                    Continue →
+                </button>
+
+            </form>
+
+            <p id="message" role="status"></p>
+
+            <div class="login-footer">
+                Collaborative Shopping Made Easy ❤️
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- JavaScript -->
+    <script src="../js/storage.js"></script>
+    <script src="../js/login.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+
+@media screen and (max-width: 576px) {
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-text {
+        font-size: 12px;
+    }
+
+    .login-card {
+        padding: 25px 20px;
+    }
+
+    .login-card h1 {
+        font-size: 23px;
+    }
+
+}
+
+/* Dashboard alignment fix */
+
+.dashboard {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.dashboard .row.g-4 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 0;
+    gap: 25px;
+}
+
+.dashboard .row.g-4 > div {
+    width: 100%;
+    padding: 0;
+    min-width: 0;
+}
+
+.dashboard-card {
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+}
+
+@media (max-width: 768px) {
+    .dashboard .row.g-4 {
+        grid-template-columns: 1fr;
+    }
+}
